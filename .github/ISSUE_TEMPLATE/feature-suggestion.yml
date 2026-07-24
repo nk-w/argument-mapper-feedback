@@ -1,0 +1,57 @@
+name: Feature suggestion
+description: Suggest a future improvement
+title: "[Feature]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "Describe the need without including confidential map content."
+  - type: textarea
+    id: problem
+    attributes:
+      label: User problem
+      description: What problem or limitation are you encountering?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: What should become possible or easier?
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Current workaround
+    validations:
+      required: false
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: How often does this matter?
+      options:
+        - Every session
+        - Frequently
+        - Occasionally
+        - Rarely
+    validations:
+      required: true
+  - type: dropdown
+    id: importance
+    attributes:
+      label: Importance
+      options:
+        - Blocks important work
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I have not included confidential map content or identifying document details.
+          required: true
