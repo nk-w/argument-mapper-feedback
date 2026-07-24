@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Argument Mapper production app
+    url: https://argument-mapper.pages.dev/
+    about: Open the hosted application. Do not use this link to submit confidential map data.
