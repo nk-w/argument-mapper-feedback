@@ -1,0 +1,62 @@
+name: Data loss, save, or recovery
+description: Report missing work, save failure, backup, restore, or recovery problems
+title: "[Data safety]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not attach confidential maps, backups, screenshots containing private content, titles, filenames, images, or stable identifiers.** Preserve the affected browser profile and avoid clearing its site data.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Problem area
+      options:
+        - Continuous or forced save
+        - Missing or overwritten work
+        - Map export or import
+        - Library backup or restore
+        - Recovery history
+        - Trash or permanent deletion
+        - Storage quota or cleanup
+        - Other data-safety problem
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Exact steps
+      description: Use a disposable description and omit confidential content.
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result and recovery status
+      description: State what is missing, whether it was recoverable, and whether the affected profile still exists.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Sanitised diagnostic report
+      description: Paste the report generated in Help → Diagnostics after inspecting it. Never attach a map or backup.
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Data-safety confirmation
+      options:
+        - label: I have not attached confidential map content or files.
+          required: true
+        - label: I have stated whether the affected browser profile and its site data are still available.
+          required: true
