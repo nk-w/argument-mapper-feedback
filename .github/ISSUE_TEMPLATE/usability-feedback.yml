@@ -1,0 +1,51 @@
+name: Usability feedback
+description: Describe a confusing or difficult workflow
+title: "[Usability]: "
+labels: []
+body:
+  - type: markdown
+    attributes:
+      value: "Describe the workflow without including confidential map content."
+  - type: textarea
+    id: goal
+    attributes:
+      label: What were you trying to accomplish?
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: What did you try?
+      description: Describe the controls and sequence you used.
+    validations:
+      required: true
+  - type: textarea
+    id: confusion
+    attributes:
+      label: Where did the workflow become confusing or difficult?
+    validations:
+      required: true
+  - type: textarea
+    id: expectation
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - Prevented me from completing the task
+        - Required a workaround
+        - Slowed me down
+        - Minor confusion
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy confirmation
+      options:
+        - label: I have not included confidential map content or identifying document details.
+          required: true
